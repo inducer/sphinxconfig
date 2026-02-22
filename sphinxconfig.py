@@ -45,13 +45,13 @@ def linkcode_resolve(
     for part in fullname.split("."):
         try:
             obj = getattr(obj, part)
-        except Exception:
+        except Exception:  # noqa: BLE001
             return None
 
     try:
         modpath = os.path.dirname(os.path.dirname(inspect.getsourcefile(topmod)))
         filepath = os.path.relpath(inspect.getsourcefile(obj), modpath)
-    except Exception:
+    except Exception:  # noqa: BLE001
         return None
 
     if filepath is None:
