@@ -20,12 +20,12 @@ extend-select = [
 ]
 extend-ignore = [
     "C90",  # McCabe complexity
-    "E221", # multiple spaces before operator
-    "E226", # missing whitespace around arithmetic operator
-    "E241", # multiple spaces after comma
-    "E242", # tab after comma
-    "E402", # module level import not at the top of file
-    "N818", # error suffix in exception names
+    "multiple-spaces-before-operator",
+    "missing-whitespace-around-arithmetic-operator",
+    "multiple-spaces-after-comma",
+    "tab-after-comma",
+    "module-import-not-at-top-of-file",
+    "error-suffix-on-exception-name",
 ]
 
 [tool.ruff.lint.flake8-quotes]
