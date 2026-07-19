@@ -45,13 +45,13 @@ def linkcode_resolve(
     for part in fullname.split("."):
         try:
             obj = getattr(obj, part)
-        except Exception:  # noqa: BLE001
+        except Exception:  # ruff:ignore[blind-except]
             return None
 
     try:
         modpath = os.path.dirname(os.path.dirname(inspect.getsourcefile(topmod)))
         filepath = os.path.relpath(inspect.getsourcefile(obj), modpath)
-    except Exception:  # noqa: BLE001
+    except Exception:  # ruff:ignore[blind-except]
         return None
 
     if filepath is None:
@@ -68,7 +68,7 @@ def linkcode_resolve(
         linkcode_url = (
             f"https://github.com/inducer/{project}/blob/"
             + "main"
-            + "/{filepath}#L{linestart}-L{linestop}"  # noqa: RUF027
+            + "/{filepath}#L{linestart}-L{linestop}"  # ruff:ignore[missing-f-string-syntax]
         )
 
     return linkcode_url.format(
