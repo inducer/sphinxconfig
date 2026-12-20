@@ -25,7 +25,7 @@ extend-ignore = [
     "multiple-spaces-after-comma",
     "tab-after-comma",
     "module-import-not-at-top-of-file",
-    "error-suffix-on-exception-name",
+    "exception-class-without-error-suffix",
 ]
 
 [tool.ruff.lint.flake8-quotes]
